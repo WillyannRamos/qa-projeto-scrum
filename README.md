@@ -1,4 +1,4 @@
-# qa-projeto-scrum
+# QA-Projeto-Scrum
 Projeto de QA aplicado à metodologia Scrum
 # 🧪 Projeto de QA – Metodologia Scrum
 
